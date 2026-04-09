@@ -1,0 +1,57 @@
+condition,score
+cardiac arrest,1
+stopped breathing,1
+massive hemorrhage,1
+unconscious,1
+stroke symptoms,1
+seizure active,1
+choking,1
+gunshot wound,1
+anaphylaxis,1
+chest pain,2
+just pain,2
+chest is paining,2
+paining,2
+difficulty breathing,2
+cant breathe,2
+can't breathe,2
+breathe,2
+severe trauma,1
+poisoning,1
+heart attack,1
+drowning,1
+heavy bleeding,1
+compound fracture,2
+high fever,2
+deep laceration,2
+severe abdominal pain,2
+active labor,2
+asthma attack,2
+suicidal ideation,2
+dehydration severe,2
+head injury,2
+broken bone,2
+dislocated joint,3
+persistent vomiting,3
+moderate burn,3
+fainting spell,3
+animal bite,3
+severe migraine,3
+allergic reaction,3
+sprained ankle,4
+minor cut,4
+sore throat,4
+mild fever,4
+ear ache,4
+insect bite,4
+bruised ribs,4
+cough and cold,5
+general checkup,5
+skin rash,5
+prescription refill,5
+flu symptoms,5
+medical certificate,5
+suture removal,5
+ear wax,5
+itchy eyes,5
+constipation,5
